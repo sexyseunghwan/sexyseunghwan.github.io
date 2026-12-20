@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+4:"/seunghwan_portfolio/_next/static/chunks/1hzvu5w1dfrxs.js"
+5:I[24789,["$4"],"default"]
+6:I[25420,["$4"],"default"]
+9:"/seunghwan_portfolio/_next/static/chunks/1lnf6_99yw887.js"
+a:I[94639,["$4","$9"],""]
+b:I[70034,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[70034,["$4"],"$e"]
+11:"MetadataBoundary"
+12:I[70034,["$4"],"$11"]
+14:I[62336,["$4"],"default",1]
+:HL["/seunghwan_portfolio/_next/static/chunks/1x64rb3cni07j.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"container missing","id":"main","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"페이지를 찾을 수 없습니다."}],["$","$La",null,{"href":"/","children":[["$","svg",null,{"aria-hidden":"true","width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M20 12H4m7-7-7 7 7 7"}]}]," 홈으로 돌아가기"]}]]}],[["$","script","script-0",{"src":"/seunghwan_portfolio/_next/static/chunks/1lnf6_99yw887.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/seunghwan_portfolio/_next/static/chunks/1x64rb3cni07j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/seunghwan_portfolio/_next/static/chunks/1hzvu5w1dfrxs.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/seunghwan_portfolio/_next/static/chunks/1x64rb3cni07j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Ee6vaZ6UfZJModE2Ih1qc"}
+15:I[2971,["$4"],"Header"]
+7:C
+2:["$","html",null,{"lang":"ko","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"본문 바로가기"}],["$","$L15",null,{"name":"신승환","sections":[{"id":"home","label":"홈"},{"id":"about","label":"소개"},{"id":"achievements","label":"성과"},{"id":"projects","label":"프로젝트"},{"id":"career","label":"경력"},{"id":"skills","label":"기술"}]}],["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container missing","id":"main","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"페이지를 찾을 수 없습니다."}],["$","$La",null,{"href":"/","children":[["$","svg",null,{"aria-hidden":"true","width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M20 12H4m7-7-7 7 7 7"}]}]," 홈으로 돌아가기"]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+13:[["$","title","0",{"children":"신승환 | Search Engineer"}],["$","meta","1",{"name":"description","content":"Elasticsearch 검색 시스템을 개발하고 운영합니다. 대용량 색인 데이터를 안정적으로 이관하고, 사전 배포를 자동화하고, 검색 결과의 품질을 지표로 검증합니다."}]]
