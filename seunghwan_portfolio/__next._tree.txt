@@ -3,4 +3,4 @@
 :HL["/seunghwan_portfolio/_next/static/chunks/3rwfz9h8aa--k.css","style"]
 :HL["/seunghwan_portfolio/_next/static/chunks/0ginlo3ryiop-.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"HNCg42lSEJ_tXedqoUSqg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jjz2fEdthG2ri4OrZa_Bb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
